@@ -98,35 +98,6 @@ Welcome to the MyPortal documentation wiki. MyPortal is a Python-first customer 
 - [Transcription Setup](TRANSCRIPTION-SETUP)
 - [Subscription Coterming](SUBSCRIPTION-COTERMING)
 
-## Implementation Guides
-
-- [BC3 Implementation Summary](BC3-IMPLEMENTATION-SUMMARY)
-- [BC4 Implementation Summary](BC04-IMPLEMENTATION-SUMMARY)
-- [BC5 Implementation Summary](BC5-IMPLEMENTATION-SUMMARY)
-- [BC6 Implementation Guide](BC06-IMPLEMENTATION-GUIDE)
-- [BC6 Implementation Summary](BC6-IMPLEMENTATION-SUMMARY)
-- [BC7 Implementation Summary](BC7-IMPLEMENTATION-SUMMARY)
-- [BC8 Implementation Summary](BC8-IMPLEMENTATION-SUMMARY)
-- [BC9 Implementation Summary](BC9-IMPLEMENTATION-SUMMARY)
-- [BC9 UI Guide](BC9-UI-GUIDE)
-- [BC11 Implementation Guide](BC11-IMPLEMENTATION-GUIDE)
-- [BC11 Implementation Summary](BC11-IMPLEMENTATION-SUMMARY)
-- [BC11 Entity Diagram](BC11-ENTITY-DIAGRAM)
-- [BC12 Implementation Summary](BC12-IMPLEMENTATION-SUMMARY)
-- [BC13 Implementation Summary](BC13-IMPLEMENTATION-SUMMARY)
-- [BC13 Final Summary](BC13-FINAL-SUMMARY)
-- [BC13 Final Implementation Summary](BC13-FINAL-IMPLEMENTATION-SUMMARY)
-- [BC14 Implementation Summary](BC14-IMPLEMENTATION-SUMMARY)
-- [BC14 Test Summary](BC14-TEST-SUMMARY)
-- [BC17 Implementation Summary](BC17-IMPLEMENTATION-SUMMARY)
-- [BC18 Implementation Summary](BC18-IMPLEMENTATION-SUMMARY)
-
-## UI Documentation
-
-- [BCP UI Summary](BCP-UI-SUMMARY)
-- [BCP UI UX Implementation](BCP-UI-UX-IMPLEMENTATION)
-- [BCP UI Visual Changes](BCP-UI-VISUAL-CHANGES)
-
 ## Contributing
 
 For detailed information about the project structure and development workflow, see the main [README](https://github.com/bradhawkins85/MyPortal/blob/main/README.md).
